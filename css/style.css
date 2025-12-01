@@ -1,0 +1,90 @@
+body {
+  color: #000000;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+header {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 40px;
+}
+
+.navi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close {
+  width: 350px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close p {
+  font-family: "Tourney", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 125;
+  font-size: 22px;
+  line-height: 18px;
+}
+
+h2 p {
+  vertical-align: top;
+}
+
+span {
+  font-family: "Staatliches", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 22px;
+  letter-spacing: 0.6px;
+}
+
+sup {
+  font-family: "Farro", sans-serif;
+  font-weight: 300;
+  font-size: 22px;
+  text-transform: capitalize;
+}
+
+h1 {
+  font-family: "Staatliches", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 55px;
+  letter-spacing: -1px;
+  line-height: 0;
+}
+
+h2 {
+  font-family: "Francois One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 36px;
+  letter-spacing: 1.4px;
+}
+
+p {
+  font-family: "PT Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 28px;
+  line-height: 48px;
+}
+
+mark {
+  background: lightgrey;
+  ;
+  padding: 0 3px;
+}
